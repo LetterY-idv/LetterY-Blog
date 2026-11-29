@@ -61,7 +61,7 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 			{
 				name: "琴弦呀 琴弦 O Strings, My Strings",
 				artist: "HOYO-MiX",
-				url: "/assets/music/HOYO-MiX - 琴弦呀，琴弦 O Strings, My Strings.flac",
+				url: "https://blogstorage.lettery.cc.cd/music/HOYO-MiX%20-%20%E7%90%B4%E5%BC%A6%E5%91%80%EF%BC%8C%E7%90%B4%E5%BC%A6%20O%20Strings%2C%20My%20Strings.flac",
 				cover:
 					"https://p2.music.126.net/330QHr0gdVzDm41ecd0RJw==/109951173956314131.jpg",
 				lrc: "/assets/music/lrc/琴弦呀，琴弦 O Strings, My Strings-HOYO-MiX.lrc",
