@@ -8,7 +8,7 @@ tags:
   - CI/CD
   - 相册
   - 安全
-category: '技术'
+category: '技术指南'
 image: './images/astro-logo-dark.png'
 slug: encrypted-gallery-protection
 series: '静态站点内容安全保护'

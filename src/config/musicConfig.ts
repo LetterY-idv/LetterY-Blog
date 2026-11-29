@@ -15,7 +15,7 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 	volume: 0.7,
 
 	// 播放模式：'list'=列表循环, 'one'=单曲循环, 'random'=随机播放
-	playMode: "list",
+	playMode: "random",
 
 	// 是否显启用歌词
 	showLyrics: true,
@@ -53,9 +53,25 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 			{
 				name: "皎洁的笑颜 Moonlike Smile",
 				artist: "陈致逸,HOYO-MiX",
-				url: "/assets/music/陈致逸,HOYO-MiX - Moonlike Smile 皎洁的笑颜.flac",
+				url: "/assets/music/陈致逸,HOYO-MiX - 皎洁的笑颜 Moonlike Smile.flac",
 				cover:
 					"https://p1.music.126.net/_U__1_DT6eLbvObNtK3apg==/109951165849462124.jpg",
+				lrc: "",
+			},
+			{
+				name: "琴弦呀 琴弦 O Strings, My Strings",
+				artist: "HOYO-MiX",
+				url: "/assets/music/HOYO-MiX - 琴弦呀，琴弦 O Strings, My Strings.flac",
+				cover:
+					"https://p2.music.126.net/330QHr0gdVzDm41ecd0RJw==/109951173956314131.jpg",
+				lrc: "/assets/music/lrc/琴弦呀，琴弦 O Strings, My Strings-HOYO-MiX.lrc",
+			},
+			{
+				name: "雪色的再会 Snowy Reunion",
+				artist: "HOYO-MiX",
+				url: "/assets/music/HOYO-MiX - 雪色的再会 Snowy Reunion.flac",
+				cover:
+					"https://p2.music.126.net/330QHr0gdVzDm41ecd0RJw==/109951173956314131.jpg",
 				lrc: "",
 			},
 		],

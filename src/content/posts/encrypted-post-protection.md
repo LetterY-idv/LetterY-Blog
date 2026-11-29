@@ -11,7 +11,7 @@ tags:
   - CI/CD
   - 安全
 image: './images/astro-logo-dark.png'
-category: '技术'
+category: '技术指南'
 slug: encrypted-post-protection
 series: '静态站点内容安全保护'
 seriesOrder: 1
