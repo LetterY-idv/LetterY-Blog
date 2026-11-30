@@ -53,13 +53,13 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 			{
 				name: "皎洁的笑颜 Moonlike Smile",
 				artist: "陈致逸,HOYO-MiX",
-				url: "/assets/music/陈致逸,HOYO-MiX - 皎洁的笑颜 Moonlike Smile.flac",
+				url: "https://blogstorage.lettery.cc.cd/music/%E9%99%88%E8%87%B4%E9%80%B8%2CHOYO-MiX%20-%20%E7%9A%8E%E6%B4%81%E7%9A%84%E7%AC%91%E9%A2%9C%20Moonlike%20Smile.flac",
 				cover:
 					"https://p1.music.126.net/_U__1_DT6eLbvObNtK3apg==/109951165849462124.jpg",
 				lrc: "",
 			},
 			{
-				name: "琴弦呀 琴弦 O Strings, My Strings",
+				name: "琴弦呀，琴弦 O Strings, My Strings",
 				artist: "HOYO-MiX",
 				url: "https://blogstorage.lettery.cc.cd/music/HOYO-MiX%20-%20%E7%90%B4%E5%BC%A6%E5%91%80%EF%BC%8C%E7%90%B4%E5%BC%A6%20O%20Strings%2C%20My%20Strings.flac",
 				cover:
@@ -69,7 +69,7 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 			{
 				name: "雪色的再会 Snowy Reunion",
 				artist: "HOYO-MiX",
-				url: "/assets/music/HOYO-MiX - 雪色的再会 Snowy Reunion.flac",
+				url: "https://blogstorage.lettery.cc.cd/music/HOYO-MiX%20-%20%E9%9B%AA%E8%89%B2%E7%9A%84%E5%86%8D%E4%BC%9A%20Snowy%20Reunion.flac",
 				cover:
 					"https://p2.music.126.net/330QHr0gdVzDm41ecd0RJw==/109951173956314131.jpg",
 				lrc: "",
