@@ -1,6 +1,7 @@
 ---
 title: '琴弦呀，琴弦 O Strings, My Strings'
 published: 2026-11-30
+updated: 2026-12-11
 description: '琴弦呀，琴弦 歌词、注音和特殊拼读'
 image: ''
 tags: [歌词]
@@ -10,9 +11,13 @@ lang: ''
 slug: o-strings-my-strings-lrc
 ---
 
+:::: code-group label="Page choices"
+
+::: code-tab label="Lyrics"
+
 > 说明：罗马音以实际演唱发音为准；`·` 表示连读不换气，`'` 表示软音/腭化。备注中标注清化、浊化、连读、特殊读法等。每组按“罗马音 → 俄文 → 中文 → 备注”四行循环。
 
-## 第一段
+**第一段**
 
 `Stru·ny`  
 Струны  
@@ -49,7 +54,7 @@ slug: o-strings-my-strings-lrc
 谁才能得享自由  
 备注：кого 读 ka-vo；доля 的 л 软化；вольная 的 ль 为软音 l'，-ная 连读。
 
-`Eezhn' kha·ro·sha·ya?`  
+`Eezhyzn' kha·ro·sha·ya?`  
 И жизнь хорошая?  
 谁才能不必悲伤  
 备注：жизнь 实际读 zhyzn'，词尾 ь 软化；хорошая 的 х 读 kh，-шая 读 sha-ya。
@@ -89,22 +94,17 @@ slug: o-strings-my-strings-lrc
 谁才能得享自由  
 备注：同前：доля 的 л 软化；вольная 的 ль=l'。
 
-`Eezhn' kha·ro·sha·ya?`  
+`Eezhyzn' kha·ro·sha·ya?`  
 И жизнь хорошая?  
 谁才能不必悲伤  
 备注：同前：жизнь 读 zhyzn'；хорошая 的 х=kh。
 
-`Eezhn' kha·ro·sha·ya?`  
+`Eezhyzn' kha·ro·sha·ya?`  
 И жизнь хорошая?  
 谁才能不必悲伤  
 备注：重复句；发音同上。
 
-（无）  
-（无）  
-谁才能不必悲伤  
-备注：上一段末句的重复行；若演唱版本此处为间奏，可忽略不唱。
-
-## 第二段
+**第二段**
 
 `Nye plach a·ba mnye, lyu·bof'`  
 Не плачь обо мне, любовь  
@@ -131,7 +131,7 @@ slug: o-strings-my-strings-lrc
 唱吧，唱得心儿无比惬意  
 备注：ты=ty；пой=poy；до 读 da；конца 读 kan-tsa；любовь 词尾清化 lyu-bof'。
 
-`Poy da kan·tsa, za·but', shto zheet' nye·vmoch'`  
+`Poy da kan·tsa, za·but', chto zheet' nye·vmoch'`  
 Пой до конца, забудь, что жить невмочь  
 把那难忍的苦痛忘个干净  
 备注：забудь 词尾 дь 清软读 t'，即 za-but'；что 特殊读 shto；жить 读 zheet'；невмочь 连读 nye-vmoch'，词尾 ч 软清。
@@ -171,7 +171,7 @@ slug: o-strings-my-strings-lrc
 唱吧，唱得心儿无比惬意  
 备注：同前：конца=kan-tsa；любовь=lyu-bof'。
 
-`Poy da kan·tsa, za·but', shto zheet' nye·vmoch'`  
+`Poy da kan·tsa, za·but', chto zheet' nye·vmoch'`  
 Пой до конца, забудь, что жить невмочь  
 把那难忍的苦痛忘个干净  
 备注：同前：забудь=za-but'；что=shto；жить=zheet'；невмочь=nye-vmoch'。
@@ -181,7 +181,7 @@ slug: o-strings-my-strings-lrc
 分开我们的是长夜与高墙  
 备注：同前：пусть=pust'；между=myezh-du；тьма=t'ma；и стена 连读。
 
-`Zhee·va ta pye·snya, shto fsye stye·ny tmy kroo·sheet`  
+`Zhee·va ta pye·snya, chto fsye stye·ny tmy kroo·sheet`  
 Жива та песня, что все стены тьмы крушит  
 但我们的歌——依然活着——让它唱响  
 备注：жива 读 zhee-va；что 读 shto；все 中 в 在 с 前清化，实际读 fsye；стены 读 stye-ny；тьмы 读 tmy；крушит 读 kroo-sheet。
@@ -190,3 +190,22 @@ slug: o-strings-my-strings-lrc
 Пусть громом песня прогремит!  
 让它冲破黑夜的镣铐！  
 备注：пусть 词尾 ть 软读 t'；громом 词尾读 mam；песня=pye-snya；прогремит 读 pra-gry-meet，重音在 -мит。
+
+:::
+
+::: code-tab label="Sheet PDF"
+
+<iframe
+  src="/assets/docs/O_Strings,_My_Strings_%E2%80%93_Yijun_Jiang_(HOYO-MiX).pdf"
+  title="琴弦呀，琴弦 乐谱 PDF"
+  width="100%"
+  height="900"
+  loading="lazy"
+  style="border: 1px solid var(--line-divider); border-radius: 0.75rem;"
+></iframe>
+
+<p><a href="/assets/docs/O_Strings,_My_Strings_%E2%80%93_Yijun_Jiang_(HOYO-MiX).pdf" target="_blank" rel="noopener noreferrer">在新标签页中打开 PDF</a></p>
+
+:::
+
+::::
