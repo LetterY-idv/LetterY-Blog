@@ -64,12 +64,11 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			titleSize: "4.5rem",
 			// 主页横幅副标题
 			subtitle: [
-				"In Reddened Chrysalis, I Once Rest",
-				"From Shattered Sky, I Free Fall",
-				"Amidst Silenced Stars, I Deep Sleep",
-				"Upon Lighted Fyrefly, I Soon Gaze",
-				"From Undreamt Night, I Thence Shine",
-				"In Finalized Morrow, I Full Bloom",
+				"Importance always means one thing in relation to another.",
+				"There is no such thing as importance alone.",
+				'What if "nothing" never existed?',
+				"Maybe there is, and always was,",
+				"an everything forever.",
 			],
 			// 主页横幅副标题字体大小
 			subtitleSize: "1.5rem",
@@ -79,9 +78,9 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 				// 打字机关闭 → 每次刷新随机显示一条副标题
 				enable: true,
 				// 打字速度（毫秒）
-				speed: 100,
+				speed: 50,
 				// 删除速度（毫秒）
-				deleteSpeed: 50,
+				deleteSpeed: 35,
 				// 完全显示后的暂停时间（毫秒）
 				pauseTime: 2000,
 			},
